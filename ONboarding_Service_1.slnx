@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ONboarding.API/ONboarding.API.csproj" Id="4d8a3c82-d321-477a-ba81-bb5d37f21e1c" />
+    <Project Path="src/Onboarding.Application/Onboarding.Application.csproj" Id="f38224c5-3262-485d-a490-7548af146ed2" />
+    <Project Path="src/ONboarding.Domain/ONboarding.Domain.csproj" Id="8e77ba1a-d3ca-42b7-ab91-87c822542f67" />
+    <Project Path="src/ONboarding.Infrastructure/ONboarding.Infrastructure.csproj" Id="e7a7b8b6-4a51-4c9a-830a-ff47de1325df" />
+  </Folder>
+  <Folder Name="/tests/" />
+</Solution>
